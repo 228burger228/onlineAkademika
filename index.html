@@ -4,13 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Опытный педагог для детей и подростков 6-18 лет. Дистанционные занятия, индивидуальный подход, проверенные методики обучения.">
-    <meta name="keywords" content="педагог, репетитор, онлайн занятия, помощь в учебе, развитие ребенка, подготовка к школе, репетитор по основным предметам">
-    <meta name="author" content="Педагог">
-    <meta property="og:title" content="Педагог для детей и подростков 6-18 лет">
-    <meta property="og:description" content="Индивидуальный подход, современные методики обучения, 10+ лет опыта">
-    <meta property="og:type" content="website">
-    
+    <meta name="keywords" content="педагог, репетитор, онлайн занятия, помощь в учебе, развитие ребенка, подготовка к школе">
     <title>Педагог для детей и подростков | Дистанционные занятия</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     
     <style>
         /* ===== RESET & VARIABLES ===== */
@@ -25,7 +24,7 @@
             --primary-dark: #2C2C2C;
             --text-secondary: #6B6B6B;
             --bg-light: #FFFCF7;
-            --bg-soft: #F9F6F1;
+            --bg-surface: #F4F1EB;
             --accent-green: #3A8C5C;
             --border-light: #E8E5E0;
             
@@ -50,30 +49,43 @@
         }
 
         /* ===== TYPOGRAPHY ===== */
-        h1, h2, h3, h4, h5, h6 {
-            font-family: var(--font-display);
-            font-weight: 700;
-            line-height: 1.2;
-            margin-bottom: 1rem;
-        }
-
         h1 {
-            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-family: var(--font-display);
+            font-size: clamp(2.8rem, 5vw, 3.5rem);
             font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--primary-dark);
+            max-width: 65ch;
+            letter-spacing: -0.02em;
         }
 
         h2 {
-            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--primary-dark);
         }
 
         h3 {
-            font-size: clamp(1.3rem, 3vw, 1.8rem);
+            font-family: var(--font-display);
+            font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 0.75rem;
+            color: var(--primary-dark);
         }
 
         p {
-            margin-bottom: 1rem;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 400;
+            line-height: 1.7;
             color: var(--text-secondary);
-            font-size: clamp(0.95rem, 2vw, 1.05rem);
+            margin-bottom: 1rem;
+            max-width: 65ch;
         }
 
         /* ===== BUTTONS ===== */
@@ -81,7 +93,7 @@
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            padding: 0.875rem 1.75rem;
+            padding: 1rem 2rem;
             font-size: 1rem;
             font-weight: 600;
             font-family: var(--font-body);
@@ -112,65 +124,9 @@
         }
 
         .btn-secondary:hover {
-            background-color: var(--bg-soft);
-        }
-
-        /* ===== FLOATING BUTTONS ===== */
-        .floating-buttons {
-            position: fixed;
-            bottom: 2rem;
-            right: 1.5rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            z-index: 999;
-        }
-
-        .floating-btn {
-            width: 56px;
-            height: 56px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            box-shadow: var(--shadow-md);
-            cursor: pointer;
-            transition: var(--transition);
-            text-decoration: none;
-        }
-
-        .floating-btn-call {
-            background-color: var(--primary-orange);
-            color: white;
-        }
-
-        .floating-btn-call:hover {
-            transform: scale(1.1);
-            background-color: #D4541F;
-        }
-
-        .floating-btn-whatsapp {
-            background-color: #25D366;
-            color: white;
-        }
-
-        .floating-btn-whatsapp:hover {
-            transform: scale(1.1);
-            background-color: #1EA952;
-        }
-
-        @media (max-width: 640px) {
-            .floating-buttons {
-                bottom: 1rem;
-                right: 1rem;
-            }
-
-            .floating-btn {
-                width: 50px;
-                height: 50px;
-                font-size: 1.25rem;
-            }
+            background-color: var(--bg-light);
+            border-color: #D4541F;
+            color: #D4541F;
         }
 
         /* ===== CONTAINER ===== */
@@ -187,43 +143,32 @@
 
         @media (max-width: 768px) {
             section {
-                padding: 3rem 0;
+                padding: 3.5rem 0;
             }
         }
 
-        /* ===== HEADER / HERO ===== */
+        /* ===== HERO ===== */
         .hero {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 3rem;
+            gap: 4rem;
             align-items: center;
-            padding: 4rem 0 5rem 0;
+            padding: 5rem 0;
+        }
+
+        .hero-content {
+            max-width: 550px;
         }
 
         .hero-content h1 {
-            color: var(--primary-dark);
             margin-bottom: 1.5rem;
         }
 
-        .hero-stat {
-            font-size: clamp(1.5rem, 3vw, 2.2rem);
-            font-family: var(--font-display);
-            font-weight: 800;
-            color: var(--primary-orange);
-            margin-bottom: 0.5rem;
-        }
-
-        .hero-stat-label {
-            font-size: 0.95rem;
-            color: var(--text-secondary);
-            margin-bottom: 2rem;
-        }
-
         .hero-text {
-            margin-bottom: 2rem;
-            font-size: 1.1rem;
-            color: var(--text-secondary);
+            font-size: 1.05rem;
             line-height: 1.8;
+            margin-bottom: 2.5rem;
+            color: var(--text-secondary);
         }
 
         .hero-buttons {
@@ -234,16 +179,10 @@
 
         .hero-image {
             width: 100%;
-            max-width: 500px;
             height: 500px;
-            background: linear-gradient(135deg, var(--bg-soft) 0%, var(--border-light) 100%);
+            background: linear-gradient(135deg, var(--bg-surface) 0%, var(--border-light) 100%);
             border-radius: 12px;
             overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-secondary);
-            font-size: 3rem;
         }
 
         .hero-image img {
@@ -256,16 +195,16 @@
             .hero {
                 grid-template-columns: 1fr;
                 gap: 2rem;
-                padding: 2rem 0 3rem 0;
+                padding: 3rem 0;
             }
 
             .hero-image {
                 height: 350px;
-                max-width: 100%;
             }
 
             .hero-buttons {
                 flex-direction: column;
+                width: 100%;
             }
 
             .btn {
@@ -274,24 +213,20 @@
             }
         }
 
-        /* ===== ABOUT SECTION ===== */
+        /* ===== ABOUT ===== */
         .about {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 3rem;
+            gap: 4rem;
             align-items: center;
         }
 
         .about-image {
             width: 100%;
             height: 450px;
-            background: var(--bg-soft);
+            background: var(--bg-surface);
             border-radius: 12px;
             overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
             order: 2;
         }
 
@@ -303,30 +238,11 @@
 
         .about-content {
             order: 1;
+            max-width: 550px;
         }
 
-        .about-content h2 {
+        .about-content p {
             margin-bottom: 1.5rem;
-        }
-
-        .about-list {
-            list-style: none;
-            margin-bottom: 2rem;
-        }
-
-        .about-list li {
-            padding: 0.75rem 0 0.75rem 2rem;
-            position: relative;
-            margin-bottom: 0.5rem;
-        }
-
-        .about-list li:before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: var(--accent-green);
-            font-weight: bold;
-            font-size: 1.2rem;
         }
 
         @media (max-width: 768px) {
@@ -345,52 +261,58 @@
             }
         }
 
-        /* ===== SERVICES GRID ===== */
-        .services {
-            background-color: var(--bg-soft);
-            border-radius: 12px;
-            padding: 3rem;
+        /* ===== SERVICES ===== */
+        .services-section {
+            background-color: var(--bg-surface);
+            border-radius: 16px;
+            padding: 4rem;
+            margin: 3rem 0;
         }
 
-        .services h2 {
-            margin-bottom: 2.5rem;
+        .section-heading {
             text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .section-heading h2 {
+            margin-bottom: 0.75rem;
+        }
+
+        .section-heading p {
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin: 0 auto;
         }
 
         .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 2rem;
         }
 
         .service-card {
             background-color: white;
             padding: 2rem;
-            border-radius: 8px;
+            border-radius: 12px;
+            border: 1px solid var(--border-light);
             box-shadow: var(--shadow-sm);
             transition: var(--transition);
-            border: 1px solid var(--border-light);
         }
 
         .service-card:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-        }
-
-        .service-icon {
-            font-size: 0;
-            margin-bottom: 0;
-            display: none;
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary-orange);
         }
 
         .service-card h3 {
             margin-bottom: 0.75rem;
-            color: var(--primary-dark);
+            font-size: 1.2rem;
         }
 
         .service-card p {
             font-size: 0.95rem;
-            margin-bottom: 1rem;
+            margin-bottom: 1.25rem;
         }
 
         .service-meta {
@@ -401,7 +323,7 @@
         }
 
         @media (max-width: 768px) {
-            .services {
+            .services-section {
                 padding: 2rem 1.5rem;
             }
 
@@ -409,75 +331,381 @@
                 gap: 1.5rem;
             }
         }
+    </style>
+</head>
+<body>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="container" style="display: contents;">
+            <div class="hero-content">
+                <h1>Ваш ребенок не любит учиться? Я изменю это.</h1>
+                <p class="hero-text">За 10 лет я помогла сотням детей полюбить обучение. Они начинают верить в себя, готовят уроки без напоминаний и улучшают оценки. Дистанционные занятия с индивидуальным подходом — один на один, без суеты.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Начать занятия</a>
+                    <a href="#faq" class="btn btn-secondary">Узнать подробнее</a>
+                </div>
+            </div>
+            <div class="hero-image"></div>
+        </div>
+    </section>
 
-        /* ===== ADVANTAGES / TIMELINE ===== */
-        .advantages {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2.5rem;
-        }
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <div class="about">
+                <div class="about-content">
+                    <h2>Обо мне</h2>
+                    <p>Когда я начинала преподавать, думала, что образование — это про оценки и результаты. Но за 10 лет поняла: это про доверие. Мой первый ученик боялся контрольных, не верил в себя. Через три месяца занятий он сам готовил домашку. Сейчас он в вузе, пишет мне спасибо.</p>
+                    <p>Я работаю с детьми и подростками, которые "не любят учиться" или "отстают". На самом деле, они просто ждут, пока кто-то их поймёт. Я адаптирую подход под каждого: для одного — логические задачи, для другого — визуальные схемы. За 10 лет помогла сотням семей. Средний результат: оценки растут на 1,5 балла за семестр, но главное — дети начинают верить в себя.</p>
+                </div>
+                <div class="about-image"></div>
+            </div>
+        </div>
+    </section>
 
-        .advantage-item {
-            text-align: center;
-        }
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <div class="services-section">
+                <div class="section-heading">
+                    <h2>Направления занятий</h2>
+                    <p>Адаптированные программы для разных возрастов и уровней подготовки</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Помощь в учебе</h3>
+                        <p>Поддержка по основным предметам: русский язык, математика, окружающий мир и другие дисциплины. Разбираем сложные темы, готовим к контрольным.</p>
+                        <div class="service-meta">Возраст: 6–18 лет | Онлайн</div>
+                    </div>
+                    <div class="service-card">
+                        <h3>Развитие памяти и внимания</h3>
+                        <p>Специальные упражнения и техники для улучшения концентрации, памяти и когнитивных функций. Помогаю детям лучше запоминать и удерживать внимание.</p>
+                        <div class="service-meta">Возраст: 6–16 лет | Онлайн</div>
+                    </div>
+                    <div class="service-card">
+                        <h3>Развитие навыков обучения</h3>
+                        <p>Научу эффективным методам учебы: конспектирование, планирование, работа с информацией, как готовиться к экзаменам без стресса.</p>
+                        <div class="service-meta">Возраст: 7–18 лет | Онлайн</div>
+                    </div>
+                    <div class="service-card">
+                        <h3>Консультации для родителей</h3>
+                        <p>Совет и поддержка по вопросам обучения, мотивации и развития ребенка. Обсуждаем стратегию поддержки дома и помощи при трудностях.</p>
+                        <div class="service-meta">Онлайн звонок</div>
+                    </div>
+                    <div class="service-card">
+                        <h3>Индивидуальные занятия</h3>
+                        <p>Программа разрабатывается под каждого ученика с учетом его целей, стиля обучения и особенностей. Гибкий график, длительность урока по вашему выбору.</p>
+                        <div class="service-meta">Возраст: 6–18 лет | Онлайн</div>
+                    </div>
+                    <div class="service-card">
+                        <h3>Подготовка к экзаменам</h3>
+                        <p>Интенсивная подготовка к ОГЭ, ЕГЭ и другим экзаменам. Разбираю типичные ошибки, тренирую технику ответов, работаю над уверенностью.</p>
+                        <div class="service-meta">Возраст: 9–18 лет | Онлайн</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        .advantage-number {
-            font-size: 3rem;
-            font-family: var(--font-display);
-            color: var(--primary-orange);
-            font-weight: 800;
-            margin-bottom: 0.5rem;
-        }
+    <!-- TIMELINE / HOW IT WORKS -->
+    <section id="timeline">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Как это работает</h2>
+                <p>Реальный результат: от паники перед экзаменом к уверенности за 12 недель</p>
+            </div>
+            
+            <div class="timeline-story">
+                <div class="timeline-item">
+                    <div class="timeline-marker">Неделя 1–2</div>
+                    <div class="timeline-content">
+                        <h3>Диагностика и планирование</h3>
+                        <p>Первый урок — я слушаю, не учу. Узнаю, где пробелы, какой стиль обучения подходит. Составляю личный план на 12 недель.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">Неделя 3–8</div>
+                    <div class="timeline-content">
+                        <h3>Интенсив: разбираем темы и техники</h3>
+                        <p>Занятия 2–3 раза в неделю. Не зубрёж — понимание. Учу схемы, конспектирование, как самому находить ответы. Ученик сам готовит часть домашки.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">Неделя 9–12</div>
+                    <div class="timeline-content">
+                        <h3>Полная готовность и уверенность</h3>
+                        <p>Написали 3 пробных экзамена. Балл растёт. Ребёнок уже не паникует, если видит новую задачу — знает, как подойти. На реальном экзамене сдаёт на 4–5.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        .advantage-text {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-        }
+    <!-- RESULTS -->
+    <section id="results">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Результаты учеников</h2>
+                <p>Вот какие изменения видят родители после занятий</p>
+            </div>
+            <div class="results-grid">
+                <div class="result-card">
+                    <h3>Улучшение оценок</h3>
+                    <p>Средний прирост оценок — 1,5 балла за семестр</p>
+                </div>
+                <div class="result-card">
+                    <h3>Уверенность</h3>
+                    <p>Ребенок перестает бояться контрольных и экзаменов</p>
+                </div>
+                <div class="result-card">
+                    <h3>Мотивация</h3>
+                    <p>Появляется интерес к учебе и развитию</p>
+                </div>
+                <div class="result-card">
+                    <h3>Самостоятельность</h3>
+                    <p>Учатся учиться самостоятельно и эффективно</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Отзывы родителей</h2>
+                <p>Что говорят семьи, которые занимались со мной</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Мой сын полюбил математику! За три месяца занятий оценки выросли с двоек на четверки. Спасибо огромное!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">А</div>
+                        <div>
+                            <strong>Анна М.</strong>
+                            <p>Мама ученика 7 класса</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Дочь была в панике перед ОГЭ. Педагог помогла разобраться со всеми темами и теперь она сдала на 4!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">И</div>
+                        <div>
+                            <strong>Ирина К.</strong>
+                            <p>Мама ученицы 9 класса</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Такой терпеливый педагог! Сын теперь сам готовит уроки, не нужно из-под палки тянуть. Результат видно сразу."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">О</div>
+                        <div>
+                            <strong>Олег Р.</strong>
+                            <p>Папа ученика 5 класса</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Спасибо за помощь в подготовке к ЕГЭ. Удалось поднять балл на 20 пунктов. Очень профессиональный подход!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">Е</div>
+                        <div>
+                            <strong>Елена В.</strong>
+                            <p>Мама ученицы 11 класса</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Часто спрашивают</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Как проходит первое занятие?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Первое занятие — это встреча и диагностика. Я слушаю, задаю вопросы о том, как ребенок учится, где возникают трудности, что ему нравится. Мы не учимся, а готовимся к обучению. Я составляю план на месяц-два, если вы хотите продолжить.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Какова стоимость и как часто нужно заниматься?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Стоимость зависит от программы. Обычно рекомендую 2–3 занятия в неделю по 60–90 минут для сдвига результатов. Дешевле брать 8-недельный пакет, чем разовые уроки. Для консультаций родителей — 1–2 встречи в месяц достаточно.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Есть ли гарантия улучшения оценок?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Гарантию результатов дать никто не может — это зависит и от ребенка, и от готовности родителей поддерживать. Но я гарантирую честную работу, регулярное общение с родителями и адаптацию программы под реальный прогресс. Средний результат: +1,5 балла за семестр при занятиях 2–3 раза в неделю.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Можно ли попробовать одно занятие?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да, конечно. Первое пробное занятие — это встреча. После этого вы поймете, подходим ли мы друг другу и имеет ли смысл продолжить. Я не люблю продавать, мне нравится помогать тем, кто готов менять ситуацию.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Какой формат обучения: только онлайн?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да, только онлайн. Это удобнее всем: ребенок в комфортной среде дома, нет времени в пути, легко перенести время при форс-мажоре. Я работаю через Zoom, Google Meet или Skype — выбирайте, какой платформе доверяете.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-section">
+                <div class="section-heading">
+                    <h2>Начните занятия</h2>
+                    <p>Первое пробное занятие без обязательств</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Как со мной связаться</h3>
+                        <p>Заполните форму, и я отвечу в течение суток. Предпочитаю работать честно и открыто, поэтому первая консультация всегда бесплатна.</p>
+                        <div class="contact-item">
+                            <strong>Email:</strong>
+                            <a href="mailto:hello@example.com">hello@example.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Телефон:</strong>
+                            <a href="tel:+79267863939">+7 (926) 786-39-39</a>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Расскажите о ситуации ребенка</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Педагог. Все права защищены.</p>
+            <p>Дистанционные занятия для детей и подростков 6–18 лет</p>
+        </div>
+    </footer>
+
+
+        /* ===== TIMELINE ===== */
         .timeline-story {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 2.5rem;
+            gap: 3rem;
             margin-top: 2rem;
         }
 
         .timeline-item {
             display: grid;
             grid-template-columns: 140px 1fr;
-            gap: 2rem;
+            gap: 2.5rem;
             align-items: flex-start;
         }
 
         .timeline-marker {
             font-size: 0.9rem;
             font-weight: 700;
-            color: var(--primary-orange);
+            color: white;
+            background: var(--primary-orange);
             text-transform: uppercase;
             letter-spacing: 0.05em;
-            padding: 0.75rem 1rem;
-            background: var(--bg-soft);
-            border-radius: 6px;
+            padding: 1rem 1.25rem;
+            border-radius: 8px;
             text-align: center;
         }
 
         .timeline-content {
-            padding: 1.5rem;
+            padding: 2rem;
             background: white;
             border: 1px solid var(--border-light);
-            border-radius: 8px;
+            border-radius: 12px;
         }
 
         .timeline-content h3 {
             margin-bottom: 0.75rem;
-            color: var(--primary-dark);
-            font-size: 1.3rem;
         }
 
         .timeline-content p {
             margin: 0;
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            line-height: 1.7;
         }
 
         @media (max-width: 768px) {
@@ -491,60 +719,47 @@
             }
         }
 
-        /* ===== RESULTS SECTION ===== */
+        /* ===== RESULTS ===== */
         .results-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 2rem;
-            margin-top: 2.5rem;
+            margin-top: 2rem;
         }
 
         .result-card {
             background-color: white;
             padding: 2rem;
-            border-radius: 8px;
-            text-align: center;
+            border-radius: 12px;
             border: 1px solid var(--border-light);
             box-shadow: var(--shadow-sm);
+            transition: var(--transition);
         }
 
-        .result-icon {
-            font-size: 0;
-            margin-bottom: 0;
-            display: none;
+        .result-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
         }
 
         .result-card h3 {
+            font-size: 1.1rem;
             margin-bottom: 0.5rem;
         }
 
-        /* ===== TESTIMONIALS (CREATIVE) ===== */
-        .testimonials-section {
-            background-color: white;
-            border-radius: 0;
-            padding: 0;
-        }
-
-        .testimonials-section h2 {
-            margin-bottom: 2.5rem;
-            text-align: center;
-        }
-
-        .testimonials-container {
+        /* ===== TESTIMONIALS ===== */
+        .testimonials-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 2rem;
-            grid-auto-rows: auto;
+            margin-top: 2rem;
         }
 
         .testimonial-card {
             background: white;
-            border-radius: 12px;
             padding: 2rem;
-            box-shadow: var(--shadow-sm);
-            position: relative;
+            border-radius: 12px;
             border: 1px solid var(--border-light);
-            scroll-snap-align: start;
+            box-shadow: var(--shadow-sm);
             transition: var(--transition);
         }
 
@@ -553,27 +768,23 @@
             transform: translateY(-2px);
         }
 
-        .testimonial-card:nth-child(2) {
-            grid-row: span 1;
-        }
-
-        .testimonial-card:nth-child(3) {
-            grid-row: span 1;
-        }
-
-        .testimonial-stars {
+        .testimonial-rating {
             display: flex;
             gap: 0.25rem;
             margin-bottom: 1rem;
-            font-size: 1.2rem;
+        }
+
+        .star {
+            color: var(--primary-orange);
+            font-size: 1.1rem;
         }
 
         .testimonial-text {
             font-size: 1rem;
-            color: var(--primary-dark);
+            line-height: 1.7;
             margin-bottom: 1.5rem;
             font-style: italic;
-            line-height: 1.7;
+            color: var(--primary-dark);
         }
 
         .testimonial-author {
@@ -593,176 +804,162 @@
             justify-content: center;
             font-weight: bold;
             flex-shrink: 0;
+            font-size: 1rem;
         }
 
-        .testimonial-info h4 {
+        .testimonial-author strong {
             font-size: 0.95rem;
+            display: block;
             margin-bottom: 0.25rem;
-            color: var(--primary-dark);
         }
 
-        .testimonial-info p {
-            font-size: 0.8rem;
-            color: var(--text-secondary);
+        .testimonial-author p {
+            font-size: 0.85rem;
             margin: 0;
-        }
-
-        @media (max-width: 768px) {
-            .testimonials-container {
-                scroll-snap-type: x mandatory;
-            }
-
-            .testimonial-card {
-                flex: 0 0 280px;
-            }
-        }
-
-        /* ===== GALLERY ===== */
-        .gallery {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-            margin-top: 2rem;
-        }
-
-        .gallery-item {
-            position: relative;
-            overflow: hidden;
-            border-radius: 8px;
-            aspect-ratio: 1;
-            background: var(--bg-soft);
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .gallery-item:hover {
-            transform: scale(1.03);
-        }
-
-        .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .gallery-placeholder {
-            width: 100%;
-            height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
-            background: linear-gradient(135deg, #f5f2ed 0%, #efe9e0 100%);
         }
 
         /* ===== FAQ ===== */
         .faq-list {
             display: grid;
             gap: 1rem;
+            margin-top: 2rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         .faq-item {
             background: white;
             border: 1px solid var(--border-light);
-            border-radius: 8px;
+            border-radius: 12px;
             overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .faq-item:hover {
+            border-color: var(--primary-orange);
+            box-shadow: var(--shadow-sm);
         }
 
         .faq-question {
+            width: 100%;
             padding: 1.5rem;
-            cursor: pointer;
+            background: white;
+            border: none;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            font-size: 1rem;
             font-weight: 600;
-            background: white;
+            cursor: pointer;
             transition: var(--transition);
-            user-select: none;
+            font-family: var(--font-body);
+            color: var(--primary-dark);
+            text-align: left;
         }
 
         .faq-question:hover {
-            background: var(--bg-soft);
+            background: var(--bg-light);
         }
 
         .faq-toggle {
             font-size: 1.5rem;
-            transition: var(--transition);
+            font-weight: 700;
             color: var(--primary-orange);
+            transition: var(--transition);
+            flex-shrink: 0;
+            margin-left: 1rem;
         }
 
         .faq-item.active .faq-toggle {
-            transform: rotate(180deg);
+            transform: rotate(45deg);
         }
 
         .faq-answer {
             max-height: 0;
             overflow: hidden;
-            transition: var(--transition);
-            background: var(--bg-soft);
+            transition: max-height 0.3s ease;
+            background: var(--bg-light);
         }
 
         .faq-item.active .faq-answer {
             max-height: 500px;
-            padding: 1.5rem;
-            padding-top: 0;
+            padding: 0 1.5rem 1.5rem 1.5rem;
         }
 
-        /* ===== CONTACT FORM ===== */
+        .faq-answer p {
+            margin: 0;
+        }
+
+        /* ===== CONTACT ===== */
         .contact-section {
-            background: var(--bg-soft);
-            border-radius: 12px;
-            padding: 3rem;
+            background: var(--bg-surface);
+            border-radius: 16px;
+            padding: 4rem;
+            margin: 3rem 0;
         }
 
         .contact-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 3rem;
+            margin-top: 2rem;
         }
 
         .contact-info {
             display: flex;
             flex-direction: column;
-            gap: 2rem;
+            gap: 1.5rem;
+        }
+
+        .contact-info h3 {
+            font-size: 1.3rem;
         }
 
         .contact-item {
             display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .contact-item strong {
+            color: var(--primary-dark);
+        }
+
+        .contact-item a {
+            color: var(--primary-orange);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .contact-item a:hover {
+            color: #D4541F;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
             gap: 1.5rem;
         }
 
-        .contact-icon {
-            font-size: 2rem;
-            color: var(--primary-orange);
-            flex-shrink: 0;
-        }
-
-        .contact-item h3 {
-            margin-bottom: 0.25rem;
-            font-size: 1.1rem;
-        }
-
-        .contact-item p {
-            margin: 0;
-        }
-
         .form-group {
-            margin-bottom: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
         }
 
         .form-group label {
-            display: block;
-            margin-bottom: 0.5rem;
             font-weight: 600;
             color: var(--primary-dark);
+            font-size: 0.95rem;
         }
 
         .form-group input,
         .form-group textarea {
-            width: 100%;
-            padding: 0.875rem;
+            padding: 1rem;
             border: 1px solid var(--border-light);
-            border-radius: 6px;
+            border-radius: 8px;
             font-family: var(--font-body);
             font-size: 1rem;
             transition: var(--transition);
@@ -800,31 +997,36 @@
         }
 
         footer p {
-            color: rgba(255, 255, 255, 0.7);
-            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+            opacity: 0.8;
+            margin: 0.5rem 0;
         }
 
-        /* ===== UTILITY ===== */
-        .section-title {
-            text-align: center;
-            margin-bottom: 3rem;
-        }
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 640px) {
+            h1 {
+                font-size: 2rem;
+            }
 
-        .section-title h2 {
-            margin-bottom: 1rem;
-        }
+            h2 {
+                font-size: 1.5rem;
+            }
 
-        .section-title p {
-            font-size: 1.05rem;
-            max-width: 600px;
-            margin: 0 auto;
+            section {
+                padding: 2.5rem 0;
+            }
+
+            .btn {
+                padding: 0.9rem 1.5rem;
+                font-size: 0.95rem;
+            }
         }
 
         /* ===== ANIMATIONS ===== */
         @keyframes fadeInUp {
             from {
                 opacity: 0;
-                transform: translateY(30px);
+                transform: translateY(20px);
             }
             to {
                 opacity: 1;
@@ -832,500 +1034,33 @@
             }
         }
 
-        .fade-in {
+        body > section {
             animation: fadeInUp 0.6s ease-out;
         }
-
-        /* ===== RESPONSIVE ===== */
-        @media (max-width: 640px) {
-            .container {
-                padding: 0 1rem;
-            }
-
-            section {
-                padding: 2.5rem 0;
-            }
-
-            h1 {
-                font-size: 1.8rem;
-            }
-
-            h2 {
-                font-size: 1.4rem;
-            }
-
-            .hero-buttons {
-                flex-direction: column;
-                width: 100%;
-            }
-
-            .btn {
-                width: 100%;
-                justify-content: center;
-            }
-
-            .advantage-number {
-                font-size: 2.5rem;
-            }
-        }
     </style>
-</head>
-<body>
-    <!-- HERO SECTION -->
-    <section class="hero" id="hero">
-        <div class="container" style="display: contents;">
-            <div class="hero-content">
-                <h1>Ваш ребенок не любит учиться? Я изменю это.</h1>
-                <p class="hero-text">За 10 лет я помогла сотням детей полюбить обучение. Они начинают верить в себя, готовят уроки без напоминаний и улучшают оценки. Дистанционные занятия с индивидуальным подходом — один на один, без суеты.</p>
-                <div class="hero-buttons">
-                    <a href="tel:+79267863939" class="btn btn-primary">
-                        Позвонить
-                    </a>
-                    <a href="https://wa.me/79267863939" class="btn btn-secondary" target="_blank">
-                        Написать в WhatsApp
-                    </a>
-                </div>
-            </div>
-            <div class="hero-image">
-            </div>
-        </div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section id="about">
-        <div class="container">
-            <div class="about">
-                <div class="about-content">
-                    <h2>Обо мне</h2>
-                    <p>Когда я начинала преподавать, думала, что образование — это про оценки и результаты. Но за 10 лет поняла: это про доверие. Мой первый ученик боялся контрольных, не верил в себя. Через три месяца занятий он сам готовил домашку. Сейчас он в вузе, пишет мне спасибо.</p>
-                    <p>Я работаю с детьми и подростками, которые "не любят учиться" или "отстают". На самом деле, они просто ждут, пока кто-то их поймёт. Я адаптирую подход под каждого: для одного — логические задачи, для другого — визуальные схемы. За 10 лет помогла сотням семей. Средний результат: оценки растут на 1,5 балла за семестр, но главное — дети начинают верить в себя.</p>
-                </div>
-                <div class="about-image">
-                    👨‍🏫
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SERVICES SECTION -->
-    <section id="services">
-        <div class="container">
-            <div class="services">
-                <h2>Направления занятий</h2>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <span class="service-icon">📚</span>
-                        <h3>Помощь в учебе</h3>
-                        <p>Поддержка по основным предметам: русский язык, математика, окружающий мир и другие дисциплины.</p>
-                        <div class="service-meta">Возраст: 6–18 лет | Формат: онлайн</div>
-                    </div>
-                    <div class="service-card">
-                        <span class="service-icon">🧠</span>
-                        <h3>Развитие памяти и внимания</h3>
-                        <p>Специальные упражнения и техники для улучшения концентрации, памяти и когнитивных функций.</p>
-                        <div class="service-meta">Возраст: 6–16 лет | Формат: онлайн</div>
-                    </div>
-                    <div class="service-card">
-                        <span class="service-icon">✍️</span>
-                        <h3>Развитие навыков обучения</h3>
-                        <p>Научу эффективным методам учебы: конспектирование, планирование, работа с информацией.</p>
-                        <div class="service-meta">Возраст: 7–18 лет | Формат: онлайн</div>
-                    </div>
-                    <div class="service-card">
-                        <span class="service-icon">💬</span>
-                        <h3>Консультации для родителей</h3>
-                        <p>Совет и поддержка по вопросам обучения, мотивации и развития ребенка.</p>
-                        <div class="service-meta">Формат: онлайн звонок</div>
-                    </div>
-                    <div class="service-card">
-                        <span class="service-icon">👨‍🎓</span>
-                        <h3>Индивидуальные занятия</h3>
-                        <p>Программа разрабатывается под каждого ученика с учетом его целей и особенностей.</p>
-                        <div class="service-meta">Возраст: 6–18 лет | Формат: онлайн</div>
-                    </div>
-                    <div class="service-card">
-                        <span class="service-icon">🌟</span>
-                        <h3>Подготовка к экзаменам</h3>
-                        <p>Интенсивная подготовка к ОГЭ, ЕГЭ и другим экзаменам с гарантированным результатом.</p>
-                        <div class="service-meta">Возраст: 9–18 лет | Формат: онлайн</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- WHY CHOOSE ME -->
-    <section id="advantages">
-        <div class="container">
-            <div class="section-title">
-                <h2>Как это работает</h2>
-                <p>Вот реальный результат: от паники перед экзаменом к уверенности за 12 недель</p>
-            </div>
-            
-            <div class="timeline-story">
-                <div class="timeline-item">
-                    <div class="timeline-marker">Неделя 1–2</div>
-                    <div class="timeline-content">
-                        <h3>Диагностика и планирование</h3>
-                        <p>Первый урок — я слушаю, не учу. Узнаю, где пробелы, какой стиль обучения подходит. Составляю личный план на 12 недель.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker">Неделя 3–8</div>
-                    <div class="timeline-content">
-                        <h3>Интенсив: разбираем темы и техники</h3>
-                        <p>Занятия 2–3 раза в неделю. Не зубрёж — понимание. Учу схемы, конспектирование, как самому находить ответы. Ученик сам готовит часть домашки.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker">Неделя 9–12</div>
-                    <div class="timeline-content">
-                        <h3>Полная готовность и уверенность</h3>
-                        <p>Написали 3 пробных экзамена. Балл растёт. Ребёнок уже не паникует, если видит новую задачу — знает, как подойти. На реальном экзамене сдаёт на 4–5.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- RESULTS SECTION -->
-    <section id="results">
-        <div class="container">
-            <div class="section-title">
-                <h2>Результаты учеников</h2>
-                <p>Вот какие изменения видят родители после занятий со мной</p>
-            </div>
-            <div class="results-grid">
-                <div class="result-card">
-                    <span class="result-icon">📈</span>
-                    <h3>Улучшение оценок</h3>
-                    <p>Средний прирост оценок — 1,5 балла за семестр</p>
-                </div>
-                <div class="result-card">
-                    <span class="result-icon">💪</span>
-                    <h3>Уверенность</h3>
-                    <p>Ребенок перестает бояться контрольных и экзаменов</p>
-                </div>
-                <div class="result-card">
-                    <span class="result-icon">🎯</span>
-                    <h3>Мотивация</h3>
-                    <p>Появляется интерес к учебе и развитию</p>
-                </div>
-                <div class="result-card">
-                    <span class="result-icon">🚀</span>
-                    <h3>Навыки</h3>
-                    <p>Учатся учиться самостоятельно и эффективно</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- TESTIMONIALS SECTION -->
-    <section id="testimonials">
-        <div class="container">
-            <div class="testimonials-section">
-                <h2>Отзывы родителей</h2>
-                <div class="testimonials-container">
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
-                        <p class="testimonial-text">"Мой сын полюбил математику! За три месяца занятий оценки выросли с двоек на четверки. Спасибо огромное!"</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">А</div>
-                            <div class="testimonial-info">
-                                <h4>Анна М.</h4>
-                                <p>Мама ученика 7 класса</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
-                        <p class="testimonial-text">"Дочь была в панике перед ОГЭ. Педагог помогла разобраться со всеми темами и теперь она сдала на 4! Огромное спасибо!"</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">И</div>
-                            <div class="testimonial-info">
-                                <h4>Ирина К.</h4>
-                                <p>Мама ученицы 9 класса</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
-                        <p class="testimonial-text">"Такой терпеливый и понимающий педагог! Сын теперь сам готовит уроки, не нужно из-под палки тянуть. Результат видно сразу."</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">О</div>
-                            <div class="testimonial-info">
-                                <h4>Олег Р.</h4>
-                                <p>Папа ученика 5 класса</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
-                        <p class="testimonial-text">"Спасибо за помощь в подготовке к ЕГЭ. Удалось поднять балл на 20 пунктов. Очень профессиональный подход!"</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">Е</div>
-                            <div class="testimonial-info">
-                                <h4>Елена Л.</h4>
-                                <p>Мама ученицы 11 класса</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
-                        <p class="testimonial-text">"Дистанционные занятия очень удобны. Занимаемся по графику, который подходит нам. Результаты превосходят ожидания!"</p>
-                        <div class="testimonial-author">
-                            <div class="testimonial-avatar">М</div>
-                            <div class="testimonial-info">
-                                <h4>Марина В.</h4>
-                                <p>Мама ученика 6 класса</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- GALLERY SECTION -->
-    <section id="gallery">
-        <div class="container">
-            <div class="section-title">
-                <h2>Галерея</h2>
-                <p>Моменты из дистанционных занятий</p>
-            </div>
-            <div class="gallery">
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">📚</div>
-                </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">💻</div>
-                </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">✏️</div>
-                </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">🎓</div>
-                </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">🧠</div>
-                </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">🎯</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ SECTION -->
-    <section id="faq">
-        <div class="container">
-            <div class="section-title">
-                <h2>Часто задаваемые вопросы</h2>
-            </div>
-            <div class="faq-list">
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>Как проходят занятия онлайн?</span>
-                        <span class="faq-toggle">▼</span>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Занятия проходят через Zoom или Google Meet в удобное время. Я использую интерактивные материалы, можем писать на виртуальной доске, обсуждать задачи в реальном времени. Дома нужен компьютер или планшет и интернет.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>Сколько длится одно занятие?</span>
-                        <span class="faq-toggle">▼</span>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Стандартное занятие длится 60 минут. Но я гибко подхожу к графику — можно заниматься 45 минут, 90 минут или по индивидуальному расписанию, в зависимости от потребностей и возраста ребенка.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>Как часто проводить занятия?</span>
-                        <span class="faq-toggle">▼</span>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Рекомендую 1-2 раза в неделю для регулярного прогресса. Но каждый случай индивидуален. Если нужна интенсивная подготовка к экзамену, можем заниматься чаще. Все обсуждаем на первой консультации.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>Какова стоимость занятий?</span>
-                        <span class="faq-toggle">▼</span>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Стоимость зависит от направления, возраста ученика и интенсивности занятий. За подробной информацией о прайс-листе и пакетах занятий свяжитесь со мной через форму или позвоните напрямую.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>Есть ли пробное занятие?</span>
-                        <span class="faq-toggle">▼</span>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Да, обязательно. Первое занятие — это консультация, на которой мы обсуждаем цели, определяем направление работы и знакомимся с ребенком. Только потом начинаем основные занятия.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>Как организована связь между занятиями?</span>
-                        <span class="faq-toggle">▼</span>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Я всегда на связи. После каждого занятия отправляю краткий отчет о том, что мы прошли, и даю рекомендации для самостоятельной работы. Родители могут писать мне вопросы, если у ребенка возникают сложности.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact">
-        <div class="container">
-            <div class="section-title">
-                <h2>Начните прямо сейчас</h2>
-                <p>Запишитесь на бесплатную консультацию или свяжитесь со мной</p>
-            </div>
-            <div class="contact-section">
-                <div class="contact-grid">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <div class="contact-icon">📞</div>
-                            <div>
-                                <h3>Телефон</h3>
-                                <p><a href="tel:+79267863939" style="color: var(--primary-orange); text-decoration: none;">8-926-786-39-39</a></p>
-                                <p style="font-size: 0.85rem; color: var(--text-secondary);">Доступна звонки и СМС</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">💬</div>
-                            <div>
-                                <h3>WhatsApp</h3>
-                                <p><a href="https://wa.me/79267863939" style="color: var(--primary-orange); text-decoration: none;" target="_blank">Написать сообщение</a></p>
-                                <p style="font-size: 0.85rem; color: var(--text-secondary);">Быстрый ответ в течение часа</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">📧</div>
-                            <div>
-                                <h3>Email</h3>
-                                <p style="margin: 0; margin-bottom: 0.25rem;">Напишите при необходимости</p>
-                                <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Отвечу в течение суток</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div>
-                        <form class="contact-form" id="contactForm">
-                            <div class="form-group">
-                                <label for="name">Ваше имя *</label>
-                                <input type="text" id="name" name="name" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="phone">Телефон *</label>
-                                <input type="tel" id="phone" name="phone" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="message">Сообщение</label>
-                                <textarea id="message" name="message" placeholder="Расскажите о себе и ваших целях"></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Записаться на консультацию</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2024 Педагог дистанционных занятий. Все права защищены.</p>
-            <p style="font-size: 0.85rem; margin-top: 1rem;">Дистанционные занятия для детей и подростков 6–18 лет</p>
-        </div>
-    </footer>
-
-    <!-- FLOATING BUTTONS -->
-    <div class="floating-buttons">
-        <a href="tel:+79267863939" class="floating-btn floating-btn-call" title="Позвонить">📞</a>
-        <a href="https://wa.me/79267863939" class="floating-btn floating-btn-whatsapp" title="WhatsApp" target="_blank">💬</a>
-    </div>
-
-    <!-- JAVASCRIPT -->
     <script>
-        // FAQ Accordion
-        document.querySelectorAll('.faq-item').forEach(item => {
-            item.querySelector('.faq-question').addEventListener('click', () => {
-                item.classList.toggle('active');
+        // FAQ toggle
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.closest('.faq-item');
+                const isActive = item.classList.contains('active');
+                
+                // Close all
+                document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+                
+                // Open clicked if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                }
             });
         });
 
-        // Contact Form
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
+        // Form submission
+        document.querySelector('.contact-form')?.addEventListener('submit', (e) => {
             e.preventDefault();
-            
-            const name = document.getElementById('name').value;
-            const phone = document.getElementById('phone').value;
-            const message = document.getElementById('message').value;
-            
-            // Format message for WhatsApp
-            const whatsappMessage = encodeURIComponent(
-                `Привет! Меня зовут ${name}. Мой телефон: ${phone}. ${message ? 'Мой вопрос: ' + message : ''}`
-            );
-            
-            // Open WhatsApp
-            window.open(`https://wa.me/79267863939?text=${whatsappMessage}`, '_blank');
-            
-            // Reset form
-            this.reset();
-        });
-
-        // Smooth scroll links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                const href = this.getAttribute('href');
-                if (href !== '#' && document.querySelector(href)) {
-                    e.preventDefault();
-                    document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
-                }
-            });
-        });
-
-        // Add fade-in animation on scroll
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver(function(entries) {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('fade-in');
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('section').forEach(section => {
-            observer.observe(section);
-        });
-
-        // Phone format
-        document.getElementById('phone').addEventListener('input', function(e) {
-            let value = e.target.value.replace(/\D/g, '');
-            if (value.length > 11) value = value.slice(0, 11);
-            e.target.value = value;
+            alert('Спасибо! Я свяжусь с вами в течение суток.');
+            e.target.reset();
         });
     </script>
-</body>
-</html>
+</head>
+<body>
