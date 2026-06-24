@@ -1,0 +1,21 @@
+{
+  "name": "pedagog-landing",
+  "version": "1.0.0",
+  "description": "Professional landing page for online tutor",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server",
+    "build": "echo 'Static HTML - no build needed'"
+  },
+  "keywords": [
+    "pedagog",
+    "tutor",
+    "online-education",
+    "landing-page"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.3.0"
+  }
+}
